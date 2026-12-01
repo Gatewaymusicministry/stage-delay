@@ -973,7 +973,7 @@
     // Smart Patch Tip Banner
     const routingBanner = document.getElementById('routingBanner');
     if (subDelayNeeded > 0.15 && fohDelayNeeded <= 0.15) {
-      routingBanner.innerHTML = `<strong>Church Platform Patch Tip:</strong> Because FOH is further back on the platform (${mainsArrival.toFixed(2)} ms), run <strong>Bose S1 Mains direct</strong> (or into CX2310 High Out) and patch <strong>ThumpSub GO → Rane Ch 1 (${subDelayNeeded.toFixed(2)} ms)</strong>${useFill && fillDelayNeeded > 0.15 ? ` and <strong>Hisonic Fill → Rane Ch 2 (${fillDelayNeeded.toFixed(2)} ms)</strong>` : ''}.`;
+      routingBanner.innerHTML = `<strong>Church Platform Patch Tip:</strong> Because FOH is sonically further back (${mainsArrival.toFixed(2)} ms), run <strong>Bose S1 Mains direct</strong> (or into CX2310 High Out) and patch <strong>ThumpSub GO → Rane Ch 1 (${subDelayNeeded.toFixed(2)} ms)</strong>${useFill && fillDelayNeeded > 0.15 ? ` and <strong>Hisonic Fill → Rane Ch 2 (${fillDelayNeeded.toFixed(2)} ms)</strong>` : ''}.`;
     } else if (fohDelayNeeded > 0.15 && subDelayNeeded <= 0.15) {
       routingBanner.innerHTML = `<strong>Patch Tip:</strong> Sub arrives later (${subArrival.toFixed(2)} ms) — run <strong>ThumpSub GO direct</strong> and patch <strong>Bose S1 Mains → Rane Ch 1 (${fohDelayNeeded.toFixed(2)} ms)</strong>${useFill && fillDelayNeeded > 0.15 ? ` and <strong>Hisonic Fill → Rane Ch 2 (${fillDelayNeeded.toFixed(2)} ms)</strong>` : ''}.`;
     } else {
